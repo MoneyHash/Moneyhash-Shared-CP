@@ -19,8 +19,8 @@ let package = Package(
         // `MoneyHashShared-cocoapods.xcframework.zip` asset of the mobile-one release.
         .binaryTarget(
             name: "MoneyHashShared",
-            url: "https://github.com/MoneyHash/Moneyhash-Shared-CP/releases/download/4.2.7/MoneyHashShared.xcframework.zip",
-            checksum: "9542ce6ccbdb5c88c4e0659a4d7fae89018160f4c70354a06231c3c03a699ae9"
+            url: "https://github.com/MoneyHash/Moneyhash-Shared-CP/releases/download/4.2.8/MoneyHashShared.xcframework.zip",
+            checksum: "13c05e54bc7ba33294beff2cd5f493e4a8a79fe81caebdb55fc34f30553ec848"
         )
     ]
 )
